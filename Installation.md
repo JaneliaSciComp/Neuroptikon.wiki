@@ -8,7 +8,7 @@
 1. If you ever want to uninstall Neuroptikon then simply drag your copy to the trash.
 
 ## Windows
-1. Download the installer.
+1. [Download the installer](https://github.com/JaneliaSciComp/Neuroptikon/releases).
 1. Launch the installer and follow the instructions to install Neuroptikon.
 1. If you chose not to launch Neuroptikon at the end of the installation then you can launch it via the Start menu under Programs -> Neuroptikon.
 1. If you ever want to uninstall Neuroptikon then choose "Uninstall Neuroptikon" from the Programs -> Neuroptikon group in the Start menu.
