@@ -1,3 +1,4 @@
+![Neuroptikon Logo](https://raw.githubusercontent.com/JaneliaSciComp/Neuroptikon/master/Artwork/Neuroptikon.png)
 Welcome to the Neuroptikon wiki!
 
 Neuroptikon is a tool for visualizing and interacting with neural circuits.
