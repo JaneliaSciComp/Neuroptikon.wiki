@@ -1,5 +1,5 @@
 ## Mac OS X
-1. Download the disk image containing the application.
+1. [Download the disk image](https://github.com/JaneliaSciComp/Neuroptikon/releases) containing the application.
 1. If the disk image does not automatically mount and open then double-click it.
 1. Copy the Neuroptikon application to your hard drive, typically the Applications folder.
 1. Copy the sample scripts folder to your desktop or other easy to find location.
