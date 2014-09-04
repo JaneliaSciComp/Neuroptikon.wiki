@@ -7,7 +7,8 @@ To test locally, you need to have certain python modules installed:
   * [on Mac and Linux] sudo easy_install wxpython
 
 To build on Mac, install the following prerequisites:
-* pcre
-* swig
-* OpenSceneGraph http://www.openscenegraph.org/index.php/download-section/stable-releases/166-openscengraph-3-2-1-release-downloads
-* osgswig
+* export CFLAGS="-arch i386 -arch x86_64"
+* pcre http://www.pcre.org/
+* swig http://sourceforge.net/projects/swig/
+* OpenSceneGraph http://www.openscenegraph.org/
+* osgswig https://github.com/cmbruns/osgswig
