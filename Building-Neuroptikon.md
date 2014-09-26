@@ -13,7 +13,11 @@ To build on Mac, install the following prerequisites:
 * OpenSceneGraph http://www.openscenegraph.org/
 * osgswig https://github.com/cmbruns/osgswig
 
+## Creating installer
+
 To create installer on Windows (from comments in setup.py):
+* Edit version number in Source/__version__.py
+* Commit current code state
 * [Install Enthought Python Distribution] [TODO is this needed?]
 * Install Inno Setup QuickStart Pack from http://jrsoftware.org/isdl.php
 * move aside networkx(?) and pyxml site-packages 
