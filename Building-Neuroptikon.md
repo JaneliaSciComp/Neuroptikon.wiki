@@ -17,6 +17,7 @@ To build on Mac, install the following prerequisites:
 
 To create installer on Windows (from comments in setup.py):
 * Edit version number in Source/\__version__.py
+* Edit Source line in Source/Neuroptikon.iss to point to local source folder
 * Commit current code state
 * [Install Enthought Python Distribution] [TODO is this needed?]
 * Install Inno Setup QuickStart Pack from http://jrsoftware.org/isdl.php
