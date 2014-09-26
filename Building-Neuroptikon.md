@@ -16,6 +16,7 @@ To build on Mac, install the following prerequisites:
 ## Creating installer
 
 To create installer on Windows (from comments in setup.py):
+* Test current code base in place
 * Edit version number in Source/\__version__.py
 * Edit Source line in Source/Neuroptikon.iss to point to local source folder
 * Commit current code state
@@ -23,5 +24,7 @@ To create installer on Windows (from comments in setup.py):
 * Install Inno Setup QuickStart Pack from http://jrsoftware.org/isdl.php
 * move aside networkx(?) and pyxml site-packages 
 * python setup.py --quiet py2exe
+* run and test resulting installer
+* create release file at github
 
 
