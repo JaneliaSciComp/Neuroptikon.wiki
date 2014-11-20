@@ -31,6 +31,7 @@ To create installer on Mac (based on comments in setup.py)
 * Make <certain> python active: sudo python_select python27 (?)
 * sudo easy_install py2app
 * sudo easy_install numpy
+* sudo easy_install sphinx
 * Install wxPython from http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-osx-unicode-2.8.12.1-universal-py2.7.dmg
 * export PYTHONPATH=/usr/local/lib/wxPython-unicode/lib/python2.5/site-packages:/Library/Python/2.5
 * python setup.py --quiet py2app
