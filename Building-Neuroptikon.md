@@ -17,6 +17,8 @@ To build on Mac, install the following prerequisites:
 ## Creating installer
 
 * Test current code base in place
+  * `cd Source`
+  * `python neuroptikon.py`
 * Edit version number in Source/\__version__.py
 
 * To create installer on Windows (from comments in setup.py):
