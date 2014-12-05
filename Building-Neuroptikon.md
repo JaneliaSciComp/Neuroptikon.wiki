@@ -12,6 +12,7 @@ To build on Mac, install the following prerequisites:
 * swig http://sourceforge.net/projects/swig/
 * OpenSceneGraph http://www.openscenegraph.org/
 * osgswig https://github.com/cmbruns/osgswig
+* python 2.7 https://www.python.org/downloads/
 
 ## Creating installer
 
@@ -27,11 +28,12 @@ To build on Mac, install the following prerequisites:
   * python setup.py --quiet py2exe
 
 * To create installer on Mac (based on comments in setup.py)
-  * Make <certain> python active: sudo python_select python27 (?)
+  * Make sure the python from python.org is your active python version
   * sudo easy_install py2app
   * sudo easy_install numpy
   * sudo easy_install sphinx
-  * Install wxPython from http://sourceforge.net/projects/wxpython/files/wxPython/3.0.1.1/wxPython3.0-osx-3.0.1.1-cocoa-py2.7.dmg/download (wx 2.8 seems to not have 64-bit support)
+  * sudo easy_install wxpython
+  * copy osgswig files _osg*.so and osg*.py to Source/lib/Darwin/ folder
   * python setup.py --quiet py2app
 
 * Finally:
