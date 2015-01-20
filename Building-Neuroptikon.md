@@ -22,21 +22,23 @@ To build on Mac, install the following prerequisites:
 * Edit version number in Source/\__version__.py
 
 * To create installer on Windows (from comments in setup.py):
-  * Edit Source line in Source/Neuroptikon.iss to point to local source folder
+  * Complete initial setup of development environment, if not already done:
+    * Edit Source line in Source/Neuroptikon.iss to point to local source folder
+    * [Install Enthought Python Distribution] [TODO is this needed?]
+    * Install Inno Setup QuickStart Pack from http://jrsoftware.org/isdl.php
   * Commit current code state
-  * [Install Enthought Python Distribution] [TODO is this needed?]
-  * Install Inno Setup QuickStart Pack from http://jrsoftware.org/isdl.php
-  * move aside networkx(?) and pyxml site-packages 
   * python setup.py --quiet py2exe
 
 * To create installer on Mac (based on comments in setup.py)
-  * Make sure the python from python.org is your active python version
-  * sudo easy_install py2app
-  * sudo easy_install numpy
-  * sudo easy_install sphinx
-  * sudo easy_install wxpython
-  * copy osgswig files _osg*.so and osg*.py to Source/lib/Darwin/ folder
+  * Complete initial setup of development environment, if not already done:
+    * Make sure the python from python.org is your active python version
+    * sudo easy_install py2app
+    * sudo easy_install numpy
+    * sudo easy_install sphinx
+    * sudo easy_install wxpython
+    * copy osgswig files _osg*.so and osg*.py to Source/lib/Darwin/ folder
   * python setup.py --quiet py2app
+  * If "hdiutil" command fails, try opening the build/.../Neuroptikon.app bundle from Finder, then rerun setup.py
 
 * Finally:
   * run and test resulting installer
