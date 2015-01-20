@@ -19,6 +19,7 @@ To build on Mac, install the following prerequisites:
 * Test current code base in place
   * `cd Source`
   * `python neuroptikon.py`
+
 * Edit version number in Source/\__version__.py
 * Edit version number in Source/Neuroptikon.iss
 
