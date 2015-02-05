@@ -14,6 +14,7 @@ To view the image, inspect the neuron by selecting it and from the menu click "V
 The example script "Sample Scripts/Neuron Links.py" shows an example of how to links to a neuron.
 
 To add links create a neuron with a list of links for the links parameter.
+
     neuron1 = network.createNeuron(name = 'neu1', links=['http://github.com/JaneliaSciComp/Neuroptikon', 'http://github.com/JaneliaSciComp/Neuroptikon/wiki']) 
 
 To view or follow the links inspect the neuron by selecting it and from the menu click "View>Open Inspector Window". You will see the url for the links. Clicking on a link will bring it up in your computer's default web browser.
