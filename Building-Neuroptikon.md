@@ -17,6 +17,7 @@ To build on Mac, install the following prerequisites:
 ## Creating installer
 
 * Test current code base in place
+  * make sure you do not have alternate version of OSG and Qt libraries on your PATH
   * `cd Source`
   * `python neuroptikon.py`
 
