@@ -18,6 +18,7 @@ To build on Mac, install the following prerequisites:
 
 * Test current code base in place
   * make sure you do not have alternate version of OSG and Qt libraries on your PATH
+    * On Windows install Qt from http://download.qt.io/archive/qt/4.7/qt-win-opensource-4.7.4-vs2008.exe
   * `cd Source`
   * `python neuroptikon.py`
 
