@@ -14,6 +14,10 @@ To build on Mac, install the following prerequisites:
 * osgswig https://github.com/cmbruns/osgswig
 * python 2.7 https://www.python.org/downloads/
 
+On Windows
+* Install Qt from     * On Windows install Qt from http://download.qt.io/archive/qt/4.7/qt-win-opensource-4.7.4-vs2008.exe (or build yourself in 32-bit with Visual Studio 2010, for better match with Python)
+
+
 ## Creating installer
 
 * Test current code base in place
