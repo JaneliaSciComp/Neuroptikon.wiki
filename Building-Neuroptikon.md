@@ -3,7 +3,7 @@ If you want to create a new installer, you are in the right place.
 
 To test locally, you need to have certain python modules installed:
 * wxpython 
-  * [on Windows] easy_install wxpython
+  * [on Windows] Install wxpython from http://wxpython.org/download.php#msw
   * [on Mac and Linux] sudo easy_install wxpython
 
 To build on Mac, install the following prerequisites:
