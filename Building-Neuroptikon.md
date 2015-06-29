@@ -49,4 +49,7 @@ On Windows
 
 * Finally:
   * run and test resulting installer
-  * create release file at github
+  * create release at github
+    * create new git tag
+    * create new release based on that tag
+    * drag installer(s) onto release
