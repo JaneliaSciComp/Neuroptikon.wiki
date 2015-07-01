@@ -8,7 +8,7 @@ To test locally, you need to have certain python modules installed:
 
 To build on Mac, install the following prerequisites:
 * export CFLAGS="-arch i386 -arch x86_64"
-* pcre http://www.pcre.org/
+* pcre http://www.pcre.org/ (make sure to not accidentally download pcre2)
 * swig http://sourceforge.net/projects/swig/
 * OpenSceneGraph http://www.openscenegraph.org/
 * osgswig https://github.com/cmbruns/osgswig
