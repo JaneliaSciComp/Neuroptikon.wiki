@@ -15,7 +15,7 @@ To find multiple neurons you have a couple of options. If they all have the same
     # Result: [<network.neuron.Neuron object at 0x0D954610>, <network.neuron.Neuron object at 0x0D948C70>,               <network.neuron.Neuron object at 0x0D954A30>, <network.neuron.Neuron object at 0x0D954DB0>, <network.neuron.Neuron object at 0x0D960610>, <network.neuron.Neuron object at 0x0D960BF0>]
 
     # find the neurons that match "PBG"
-    pbgNeurons = network.findObjecstRegex(Neuron, "^PBG*")
+    pbgNeurons = network.findObjectsRegex(Neuron, "^PBG*")
     # Result: [<network.neuron.Neuron object at 0x0D7E85D0>, <network.neuron.Neuron object at 0x0D7E8330>, <network.neuron.Neuron object at 0x0D7E8C50>, <network.neuron.Neuron object at 0x0D8A8450>, <network.neuron.Neuron object at 0x0D8A8C30>, <network.neuron.Neuron object at 0x0D8B6430>
 
 ### Selecting multiple neurons
