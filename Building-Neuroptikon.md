@@ -33,6 +33,7 @@ On Windows
     * Edit Source line in Source/Neuroptikon.iss to point to local source folder
     * Install latest Python 2.7 from python.org
     * Install Inno Setup QuickStart Pack from http://jrsoftware.org/isdl.php
+      * Be sure to install the "preprocessor" along with the compiler
   * Commit current code state
   * python setup.py --quiet py2exe
 
