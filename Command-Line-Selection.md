@@ -34,6 +34,6 @@ You can also remove a neuron or neurons from your current selection from the com
     display.deselectObject(n)
 
     # Deselect multiple neurons
-    display.delectObject(pbgNeurons)
+    display.deselectObjects(pbgNeurons)
 
 
