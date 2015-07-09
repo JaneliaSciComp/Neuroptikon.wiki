@@ -18,11 +18,11 @@ To find multiple neurons you have a couple of options. If they all have the same
     pbgNeurons = network.findObjectRegex(Neuron, "^PBG*")
     # Result: [<network.neuron.Neuron object at 0x0D7E85D0>, <network.neuron.Neuron object at 0x0D7E8330>, <network.neuron.Neuron object at 0x0D7E8C50>, <network.neuron.Neuron object at 0x0D8A8450>, <network.neuron.Neuron object at 0x0D8A8C30>, <network.neuron.Neuron object at 0x0D8B6430>
 
-### Selecting the neurons
-Once you have found your neurons you need to highlight them on the display. In this case you need to use display.selectObject(). The first parameter is a list, set, or tuple containing the network objects you want to select. The second parameter is options and is a boolean that should be True if you want to extend the current selection or False to replace the current selection. By default it is set to False so that your new selection replaces the old one.
+### Selecting multiple neurons
+Once you have found your neurons you need to highlight them on the display. In this case you need to use display.selectObjects(). The first parameter is a list, set, or tuple containing the network objects you want to select. The second parameter is options and is a boolean that should be True if you want to extend the current selection or False to replace the current selection. By default it is set to False so that your new selection replaces the old one.
 
     # Replacing the current selection
-    display.selectObject(r3Neurons)
+    display.selectObjects(r3Neurons)
 
     # Add to the current selection
     display.selectObjects(pbgNeurons, True)
