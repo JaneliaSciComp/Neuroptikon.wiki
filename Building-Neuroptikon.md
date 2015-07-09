@@ -54,3 +54,15 @@ On Windows
     * create new git tag
     * create new release based on that tag
     * drag installer(s) onto release
+
+## Creating a Release
+
+* Commit and test all changes locally.
+* Build installer (above)
+* Create git tag at current revision like "Release1.0.0rc8"
+* Push changes to github, including tags
+* On the github Neuroptikon web site, click "releases"->"Draft a new release"
+* In the "Tag version" field, select that tag you just recently pushed. It should be available as an option.
+* Fill out the title, and write some release notes in the big text area.
+* Drag your binary installers onto the designated area.
+* Click "Publish release"
