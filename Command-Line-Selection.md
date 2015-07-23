@@ -36,4 +36,15 @@ You can also remove a neuron or neurons from your current selection from the com
     # Deselect multiple neurons
     display.deselectObjects(pbgNeurons)
 
+### Specifying a color for your selection
+You can specify a color to highlight the neuron(s) that you select. All connections will be highlighted in this color. The color will be forgotten when you deselect the neuron. The color should be a tuple in the format of (Red, Green, Blue, Alpha) where each value ranges from 0-1 ex. (1, 0.5, 0, 0.4) for a tranlucent orange.
+
+# Specifying a color for a single neuron
+display.selectObject(selectedNeuron, color=(1,1,0,0.4))
+
+# With multiple neurons in your selection
+display.selectObjects(selectedNeurons, color=(1,0,1,0.4))
+
+# If you extend the selection, your newly selected neurons and connections will be highlighted in a different color than the original selection
+display.selectObjects(selectedNeurons, extend=True, color=(0,1,1,0.4))
 
