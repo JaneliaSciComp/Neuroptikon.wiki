@@ -7,4 +7,4 @@ Dr. Mitya Chklovskii | Project Lead
 Frank Midgley | Original Lead Developer
 Dr. Donald J. Olbris | Prototype Developer 
 [Dr. Christopher M. Bruns](http://www.janelia.org/people/research-resources-staff/christopher-bruns) | Lead Developer
-[Charlotte Weaver](http://www.janelia.org/people/research-resources-staff/Charlotte Weaver) |Developer
+[Charlotte Weaver](https://www.janelia.org/people/charlotte-weaver) |Developer
