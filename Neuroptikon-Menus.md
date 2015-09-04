@@ -12,6 +12,9 @@ Displays the names of neurons as overlays in the visualization when they are sel
 ### Print Neuron Names On Selection
 Prints the names of the neurons selected to the console.
 
+### Hide Unselected Neurons On Selection
+When a something is selected, all neurons that are not connected to that object are hidden and cannot be selected.
+
 ### Floats Labels On Top
 Labels appear above all other objects in the visualization. \*On by default.
 
