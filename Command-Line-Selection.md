@@ -49,3 +49,22 @@ You can specify a color to highlight the neuron(s) that you select. All connecti
     #If you extend the selection, your newly selected neurons and connections will be highlighted in a different color than the original selection
     display.selectObjects(selectedNeurons, extend=True, color=(0,1,1,0.4))
 
+
+## Selecting Neurons Based On Synapses
+You can search for neurons that are pre and post-synaptic to another neuron. 
+
+    # Find the neuron on the command line
+    n = network.findNeuron( name=‘name’ )
+    # Find neurons pre-synaptic to current neuron
+    presynapticPartners = n.searchPre()
+    # Find neurons post-synaptic to current neuron
+    postsynapticPartners = n.searchPost()
+    # Select the presynaptic partners in red and post synaptic partners in green
+    display.selectObjects(presynapticPartners, color=(1,0,0,0.4))
+    display.selectObjects(postsynapticPartners, color=(0,1,0,0.4))
+    
+You can filter search results by region, activation, neurotransmitter, and neuron name.
+
+    presynapticPartners = n.searchPre(preRegion = 'Regex', postRegion = 'Regex', postNeuron = 'Regex', activation = 'excititory', neurotransmitter = library.neurotransmitter('ACh'))
+    presynapticPartners = n.searchPre(preRegion = 'Regex', postRegion = 'Regex', preNeuron = 'Regex', activation = 'excititory', neurotransmitter = library.neurotransmitter('ACh'))
+
