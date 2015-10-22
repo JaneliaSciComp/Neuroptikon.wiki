@@ -18,3 +18,14 @@ To add links create a neuron with a list of links for the links parameter.
     neuron1 = network.createNeuron(name = 'neu1', links=['http://github.com/JaneliaSciComp/Neuroptikon', 'http://github.com/JaneliaSciComp/Neuroptikon/wiki']) 
 
 To view or follow the links inspect the neuron by selecting it and from the menu click "View>Open Inspector Window". You will see the url for the links. Clicking on a link will bring it up in your computer's default web browser.
+
+## How to add a synapse to a neuron
+The example script Sample Scripts/Synapses.py shows how to add synapses to a neuron.
+
+To add a synapse to a neuron
+
+
+    neuron.synapseOn(neuron2, preSynapticRegion=regionA, postSynapticRegion=regionB)
+    neuron2.synapseOn(neuron)
+
+Synapses are not shown by default. To show synapses deselect Hide Synapses On Connections. You can search for a neuron's pre an post-synaptic partners using neuron.searchPre() and neuron.searchPost() function. 
