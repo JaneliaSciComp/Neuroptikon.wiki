@@ -65,6 +65,6 @@ You can search for neurons that are pre and post-synaptic to another neuron.
     
 You can filter search results by region, activation, neurotransmitter, and neuron name.
 
-    presynapticPartners = n.searchPre(preRegion = 'Regex', postRegion = 'Regex', postNeuron = 'Regex', activation = 'excititory', neurotransmitter = library.neurotransmitter('ACh'))
-    presynapticPartners = n.searchPre(preRegion = 'Regex', postRegion = 'Regex', preNeuron = 'Regex', activation = 'excititory', neurotransmitter = library.neurotransmitter('ACh'))
+    presynapticPartners = n.searchPre(preRegion = 'Regex matching presynaptic region', postRegion = 'Regex matching postsynaptic region', postNeuron = 'Regex matching postsynaptic neuron name', activation = 'excititory', neurotransmitter = library.neurotransmitter('ACh'))
+    presynapticPartners = n.searchPre(preRegion = 'Regex matching presynaptic region', postRegion = 'Regex matching postsynaptic region', preNeuron = 'Regex matching presynaptic neuron name', activation = 'excititory', neurotransmitter = library.neurotransmitter('ACh'))
 
