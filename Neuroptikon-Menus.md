@@ -23,3 +23,6 @@ Animates flow of information from neurons to objects.
 
 ### Use Ghosting
 Decreases opacity of unselected objects. \*On by default. 
+
+### Hide Synapses On Connections
+This mode hides synapse connections. They will not be part of the layout either. \*On by default.
