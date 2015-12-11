@@ -29,3 +29,14 @@ To add a synapse to a neuron
     neuron2.synapseOn(neuron)
 
 Synapses are not shown by default. To show synapses deselect Hide Synapses On Connections. You can search for a neuron's pre an post-synaptic partners using neuron.searchPre() and neuron.searchPost() function. 
+
+To add regions to an existing synapse
+ 
+    synapse = neuron.synapseOn(neuron2)
+    synapse.preSynapticRegion = regionA
+    synapse.postSynapticRegion = regionB
+
+To find all pre- or post-synaptic neurons from a synapse
+
+    postSynapticNeuronList = synapse.postSynapticNeurons()
+    preSynapticNeuronList = synapse.preSynapticNeurons()
